@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>CSC-324 Portfolio - Cora S.</title>
+		<link>http://localhost:1313/</link>
+		<description>Recent content on CSC-324 Portfolio - Cora S.</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 02 Dec 2026 22:49:21 -0600</lastBuildDate>
+		
+			<atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Engineering</title>
+				<link>http://localhost:1313/engineering/</link>
+				<pubDate>Wed, 02 Dec 2026 22:49:21 -0600</pubDate>
+				<guid>http://localhost:1313/engineering/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Basic Competencies</title>
+				<link>http://localhost:1313/design/</link>
+				<pubDate>Wed, 02 Dec 2026 22:48:37 -0600</pubDate>
+				<guid>http://localhost:1313/design/</guid>
+				<description>&lt;h2 id=&#34;medium-scale-abstraction&#34;&gt;Medium-scale abstraction:&lt;/h2&gt;&#xA;&lt;p&gt;One part of the project that I contributed significantly to was the creation of a template scene for creating rooms. This scene, named room_template.tscn, is located in the Levels directory in our project directory. The accompanying script, room_template.gd, is located in the same place, and is responsible for basic logic that makes a room work properly. Specifically, I set up the node structure for the room template and almost all of the logic belonging to it. My group members were responsible for dividing the tileset into a foreground and background tileset and altering the logic to handle the combat system becoming more complex.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Verification</title>
+				<link>http://localhost:1313/verification/</link>
+				<pubDate>Wed, 02 Dec 2026 22:48:28 -0600</pubDate>
+				<guid>http://localhost:1313/verification/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Development</title>
+				<link>http://localhost:1313/development/</link>
+				<pubDate>Wed, 02 Dec 2026 22:48:18 -0600</pubDate>
+				<guid>http://localhost:1313/development/</guid>
+				<description></description>
+			</item>
+	</channel>
+</rss>
