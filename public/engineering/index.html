@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 
-    <head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script><title>Engineering &ndash; CSC-324 Portfolio - Cora S.</title>
+    <head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script><title>Basic Competencies &ndash; CSC-324 Portfolio - Cora S.</title>
 
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta charset="UTF-8"/>
@@ -32,7 +32,7 @@
 
 
 
-<meta property="og:title" content="Engineering &ndash; CSC-324 Portfolio - Cora S." />
+<meta property="og:title" content="Basic Competencies &ndash; CSC-324 Portfolio - Cora S." />
 <meta property="og:url" content="http://localhost:1313/engineering/" />
 
   
@@ -51,11 +51,11 @@
     
     <li class="main-nav__item"><a class="nav-main-item" href="http://localhost:1313/design/" title="Basic Competencies">Design</a></li>
     
-    <li class="main-nav__item"><a class="nav-main-item" href="http://localhost:1313/development/" title="Development">Development</a></li>
+    <li class="main-nav__item"><a class="nav-main-item" href="http://localhost:1313/development/" title="Basic Competencies">Development</a></li>
     
-    <li class="main-nav__item"><a class="nav-main-item active" href="http://localhost:1313/engineering/" title="Engineering">Engineering</a></li>
+    <li class="main-nav__item"><a class="nav-main-item active" href="http://localhost:1313/engineering/" title="Basic Competencies">Engineering</a></li>
     
-    <li class="main-nav__item"><a class="nav-main-item" href="http://localhost:1313/verification/" title="Verification">Verification</a></li>
+    <li class="main-nav__item"><a class="nav-main-item" href="http://localhost:1313/" title="">Verification</a></li>
     
     </ul>
 </nav>
@@ -64,10 +64,29 @@
 
             <section class="page__body">
     <header class="content__header">
-        <h1>Engineering</h1>
+        <h1>Basic Competencies</h1>
     </header>
     <div class="content__body">
-        
+        <h2 id="infrastructure">Infrastructure:</h2>
+<p>The main tools we used in our project were Github and Godot. Github was mainly useful for sharing code between members of our group, but Godot was hugely helpful for programming this project. Unlike a normal IDE, the Godot game engine made a lot of things possible that we would&rsquo;ve had a hard time doing otherwise, such as using tilemaps to create levels, and setting up collision.</p>
+<p>One specific issue that I encountered while setting up procedural generation for rooms was that the collision of tiles in the procedurally generated room wasn&rsquo;t consistent. Godot has a helpful debug menu that assists in debugging games, by allowing developers to see useful properties of different components of a game while it&rsquo;s running that aren&rsquo;t ordinarily visible. Using the Visible Collision Shapes feature, I was able to tell easily what was going on with the collision while playtesting. This allowed me to figure out the bug and fix it easily.</p>
+<h2 id="self-learning">Self-learning:</h2>
+<p>Our tech tutorial was for the most part on the Godot game engine, which we used to develop our game. While I haven&rsquo;t used any other game engines besides godot, I found the game engine very useful in developing our game. The Godot game engine has a very robust set of features that make game development easy, without compromising on functionality at all. In our tech tutorial, I was in charge of talking about Godot&rsquo;s node system. This system allows games to be constructed by layering nodes together in logical ways. Combined with attached scripts, these nodes can be used to create practically everything, and when gathered into scenes, games can be expanded and iterated upon easily.</p>
+<p>While I am a big fan of the Godot engine, we did run into an issue when using it that it&rsquo;s good to be aware of. Because of the way the engine loads files and scenes, doing a git pull while the engine is open can result in corrupted or overwritten files. This is because the engine loads the files when a project is loaded, and so if parts of the project are modified while the project is open, Godot will resist them being changed. Our group was able to resolve this issue simply by making sure to have the project closed every time we did a git pull.</p>
+<h2 id="process">Process:</h2>
+<p>When working on this project, we did our best to keep track of what we had to do and what issues and features were higher priority compared to others, using Github&rsquo;s issue tracker. Despite this, we weren&rsquo;t always the most consistent at using the issue tracker. I think the main reason for this was because it&rsquo;s a bit of a hassle to use the issue tracker for everything and we preferred to just talk about what our priorities were. We definitely got better at using it over the course of the semester, however.</p>
+<p>One practice we were able to do consistently was making sure everyone participated in code reviews. We made it so that pull requests could not be merged without approval of everyone in the group, and we were able to stick to a consistent schedule of addressing pull requests in meetings. This was useful because we were forced to look at each others&rsquo; code and try to understand it regularly.</p>
+<h2 id="collaboration">Collaboration:</h2>
+<p>Instance 1: filing and/or resolving a bug</p>
+<p>In this instance, identified by the commit &lsquo;Change z axis of player instance in running game so it is rendered properly&rsquo;, I had to collaborate with my group to fix a bug caused by merging of multiple different features. I had been working on making rooms dynamic, so they could be loaded in and out of the running_game scene, in preparation for setting up procedural generation. Something we did when we merged our various branches made it so that when I merged my changes, the room started rendering in front of the player instead of behind it. As a group we were able to figure out what the issue was, but I don&rsquo;t think I would&rsquo;ve been able to figure it out as easily by myself. We tried a couple ways of solving the problem, eventually deciding to change the z axis of the player in order to ensure it would render correctly.</p>
+<p>Instance 2: filing a pull request</p>
+<p>In this instance, identified by the commit &lsquo;Move relevant files into player folder&rsquo;, I had to collaborate with my group to make a pull request to move some files around. This pull request ended up being tricky, because moving files meant that our branches couldn&rsquo;t be merged, and we couldn&rsquo;t even resolve the conflicts we were having from the github website like we were used to doing. We thus had to collaborate to figure out why we were getting conflicts all of a sudden, which was when we realized that moving around our files was what was giving us conflicts. We were then able file the pull request again and solve the issue without much trouble.</p>
+<p>Instance 3: performing a code review of a pull request</p>
+<p>In this instance, identified by the commit &lsquo;Merge branch &lsquo;main&rsquo; into attack-selection-2&rsquo;, I had to collaborate with my group to perform a complex code review of a pull request. The branch that we were merging had been being worked on for a while, and had number of conflicts with existing files that we had to resolve. Because of this, it was critical that we understood what each of the changes were doing in order to make sure we could handle our conflicts accurately. We ended up going through the code review together instead of independently in order to make sure we each understood what was happening. As a result, we were able to merge the branches without issue.</p>
+<p>Instance 4:</p>
+<p>In this instance, identified by the commit &lsquo;restore empty tile to tileset&rsquo;, I had to collaborate with my group to fix a bug in the tileset. One of my group members had updated the tileset, but it ended up causing a bug in my procedural generation algorithm. By working together, we were able to figure out that the issue was cause by an empty tile in the tileset being overwritten with a new tile. I had been using that tile in my procedural generation algorithm to make a tile empty, but it instead was setting tiles that should be empty to a specific new tile. By working together to figure out what was going on, we were able to fix the issue easily.</p>
+<p>In each of these instances we didn&rsquo;t have much difficulty collaborating. Overall, our group had very little conflict and so collaboration went smoothly throughout the semester.</p>
+
     </div>
     <footer class="content__footer"></footer>
 

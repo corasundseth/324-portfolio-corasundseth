@@ -14,32 +14,32 @@
 		
 			<atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
 			<item>
-				<title>Engineering</title>
+				<title>Basic Competencies</title>
 				<link>http://localhost:1313/engineering/</link>
 				<pubDate>Wed, 02 Dec 2026 22:49:21 -0600</pubDate>
 				<guid>http://localhost:1313/engineering/</guid>
-				<description></description>
+				<description>&lt;h2 id=&#34;infrastructure&#34;&gt;Infrastructure:&lt;/h2&gt;&#xA;&lt;p&gt;The main tools we used in our project were Github and Godot. Github was mainly useful for sharing code between members of our group, but Godot was hugely helpful for programming this project. Unlike a normal IDE, the Godot game engine made a lot of things possible that we would&amp;rsquo;ve had a hard time doing otherwise, such as using tilemaps to create levels, and setting up collision.&lt;/p&gt;&#xA;&lt;p&gt;One specific issue that I encountered while setting up procedural generation for rooms was that the collision of tiles in the procedurally generated room wasn&amp;rsquo;t consistent. Godot has a helpful debug menu that assists in debugging games, by allowing developers to see useful properties of different components of a game while it&amp;rsquo;s running that aren&amp;rsquo;t ordinarily visible. Using the Visible Collision Shapes feature, I was able to tell easily what was going on with the collision while playtesting. This allowed me to figure out the bug and fix it easily.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Basic Competencies</title>
+				<link>http://localhost:1313/verification/</link>
+				<pubDate>Wed, 02 Dec 2026 22:48:28 -0600</pubDate>
+				<guid>http://localhost:1313/verification/</guid>
+				<description>&lt;h2 id=&#34;testing-strategies&#34;&gt;Testing Strategies:&lt;/h2&gt;&#xA;&lt;p&gt;One component of my project that I was responsible for testing was my procedural generation algorithm. I chose to test this component using unit testing. While we weren&amp;rsquo;t able to get code coverage working in Godot, I don&amp;rsquo;t think my unit tests cover a whole lot of my procedural generation script. This is mainly because my procedural generation script is complex, and I didn&amp;rsquo;t want to go overboard with testing it. I feel confident that my tests are enough that if there&amp;rsquo;s a significant issue with my proc gen, I&amp;rsquo;ll be able to tell that something went wrong.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>Basic Competencies</title>
 				<link>http://localhost:1313/design/</link>
-				<pubDate>Wed, 02 Dec 2026 22:48:37 -0600</pubDate>
+				<pubDate>Wed, 02 Dec 2026 22:48:18 -0600</pubDate>
 				<guid>http://localhost:1313/design/</guid>
-				<description>&lt;h2 id=&#34;medium-scale-abstraction&#34;&gt;Medium-scale abstraction:&lt;/h2&gt;&#xA;&lt;p&gt;One part of the project that I contributed significantly to was the creation of a template scene for creating rooms. This scene, named room_template.tscn, is located in the Levels directory in our project directory. The accompanying script, room_template.gd, is located in the same place, and is responsible for basic logic that makes a room work properly. Specifically, I set up the node structure for the room template and almost all of the logic belonging to it. My group members were responsible for dividing the tileset into a foreground and background tileset and altering the logic to handle the combat system becoming more complex.&lt;/p&gt;</description>
+				<description>&lt;h2 id=&#34;needfinding&#34;&gt;Needfinding:&lt;/h2&gt;&#xA;&lt;p&gt;In order to discover users&amp;rsquo; needs, I observed someone playing a roguelike game and gave them questions to answer afterward. In this observation, I asked my subject what their experience with gaming and the roguelike genre was, then I observed them playing their favorite roguelike of Slay the Spire 2 for half an hour. I then asked them to answer a variety of questions about what they liked about the roguelike genre and what they enjoyed about their favorite roguelike. Based on this, I identified a need for a roguelike game with enjoyable gameplay systems and which encouraged complex decision-making.&lt;/p&gt;</description>
 			</item>
 			<item>
-				<title>Verification</title>
-				<link>http://localhost:1313/verification/</link>
-				<pubDate>Wed, 02 Dec 2026 22:48:28 -0600</pubDate>
-				<guid>http://localhost:1313/verification/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Development</title>
+				<title>Basic Competencies</title>
 				<link>http://localhost:1313/development/</link>
 				<pubDate>Wed, 02 Dec 2026 22:48:18 -0600</pubDate>
 				<guid>http://localhost:1313/development/</guid>
-				<description></description>
+				<description>&lt;h2 id=&#34;medium-scale-abstraction&#34;&gt;Medium-scale abstraction:&lt;/h2&gt;&#xA;&lt;p&gt;One part of the project that I contributed significantly to was the creation of a template scene for creating rooms. This scene, named room_template.tscn, is located in the Levels directory in our project directory. The accompanying script, room_template.gd, is located in the same place, and is responsible for basic logic that makes a room work properly. Specifically, I set up the node structure for the room template and almost all of the logic belonging to it. My group members were responsible for dividing the tileset into a foreground and background tileset and altering the logic to handle the combat system becoming more complex.&lt;/p&gt;</description>
 			</item>
 	</channel>
 </rss>
